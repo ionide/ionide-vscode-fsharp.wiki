@@ -12,7 +12,7 @@ NOTE works only with `.NET Sdk` projects
 
 [[images/csproj_p2p.gif]]
 
-*Status of project references*:
+**Status of project references F# <-> C#**:
 
 - `fsproj` reference `csproj`: works, **AFTER the csproj is built and assembly exists**
 - `csproj` reference `fsproj`: doesnt work, ref issue [C# extension OmniSharp/omnisharp-vscode#1623](https://github.com/OmniSharp/omnisharp-vscode/issues/1623)
@@ -29,11 +29,13 @@ Now log in `F# Language Service` panel:
 - Show detailed info for known errors
 - log level can be configured in `settings.json` (per user/repo) as usual, but will be applied immediately without the need to reload VSCode
 
-Failed project loading because not restored:
+Some examples:
+
+- Failed project loading because not restored:
 
 [[images/project_load_failed_not_restored_log.png]]
 
-Failed project loading because msbuild (or .net cli) error:
+- Failed project loading because msbuild (or .net cli) error:
 
 [[images/project_load_failed_msbuild_error_log.png]]
 
