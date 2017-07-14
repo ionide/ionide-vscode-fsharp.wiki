@@ -1,0 +1,33 @@
+# Changelog
+
+- [Fix C# project references](#fix-csproj-p2p)
+- [Enhance F# language service logging](#enhance-log)
+
+<a name="fix-csproj-p2p"></a>
+## Fix project references to c# libraries
+
+Updated [FsAutoComplete](https://github.com/fsharp/FsAutoComplete/) version to fix `ProjectReference` to C# (or VB)
+
+NOTE works only with `.NET Sdk` projects
+
+Status:
+
+- `fsproj` reference `csproj` -> works, **AFTER the csproj is built and assembly exists**
+- `csproj` reference `fsproj` -> doesnt work, ref issue [C# extension OmniSharp/omnisharp-vscode#1623](https://github.com/OmniSharp/omnisharp-vscode/issues/1623)
+- `fsproj` -> `csproj` -> `fsproj` -> doesnt work
+
+<a name="enhance-log"></a>
+## Enhance F# language service logging
+
+Previously was difficult to diagnose failures (like during project loading) because log was not shown by default and needed configuration.
+
+Now log in `F# Language Service` panel:
+
+- Is enabled by default for errors.
+- Show detailed info for known errors
+- log level can be configured in `settings.json` (per user/repo) as usual, but will be applied immediately without the need to reload VSCode
+
+
+
+
+
