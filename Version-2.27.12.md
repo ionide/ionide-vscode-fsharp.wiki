@@ -16,7 +16,7 @@ NOTE works only with `.NET Sdk` projects
 
 - `fsproj` reference `csproj`: works, **AFTER the csproj is built and assembly exists**
 - `csproj` reference `fsproj`: doesnt work, ref issue [C# extension OmniSharp/omnisharp-vscode#1623](https://github.com/OmniSharp/omnisharp-vscode/issues/1623)
-- `fsproj` -> `csproj` -> `fsproj`: doesnt work
+- `fsproj` -> `csproj` -> `fsproj`: work only the first level (`fsproj` -> `csproj`). the last `fsproj` may work correctly, depends if is multi target framework or not.
 
 <a name="enhanced-log"></a>
 ## Enhanced F# language service logging
