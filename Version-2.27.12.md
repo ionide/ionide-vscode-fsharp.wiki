@@ -40,3 +40,7 @@ Some examples:
 [[images/project_load_failed_msbuild_error_log.png]]
 
 
+- increase log level in config for diagnostics, without restart:
+
+[[images/log_reload_cfg.gif]]
+
