@@ -17,10 +17,14 @@ ref [PR #517](https://github.com/ionide/ionide-vscode-fsharp/pull/517)
 
 Implement "Go to Definition" for `#load`, `#r`, `#I` directives
 
+[[images/gotoload.gif]]
+
 <a name="linelens"></a>
 ## LineLenses, inlined CodeLenses replacement
 
 ref [PR #510](https://github.com/ionide/ionide-vscode-fsharp/pull/510)
+
+[[images/linelens.gif]]
 
 For now it's enabled by default when code lenses are disabled :
 Fast way to enable it in setting:
