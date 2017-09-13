@@ -13,6 +13,10 @@
 <a name="go-to-for-load-directive"></a>
 ## Go-to for #load
 
+ref [PR #517](https://github.com/ionide/ionide-vscode-fsharp/pull/517)
+
+Implement "Go to Definition" for `#load`, `#r`, `#I` directives
+
 <a name="linelens"></a>
 ## LineLenses, inlined CodeLenses replacement
 
