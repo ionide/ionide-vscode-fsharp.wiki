@@ -1,3 +1,4 @@
 - [[Home]]
 - Versions:
+  - [[3.0.0|Version-3.0.0]]
   - [[2.27.12|Version-2.27.12]]
