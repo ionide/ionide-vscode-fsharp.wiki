@@ -16,6 +16,19 @@
 <a name="linelens"></a>
 ## LineLenses, inlined CodeLenses replacement
 
+ref [PR #510](https://github.com/ionide/ionide-vscode-fsharp/pull/510)
+
+For now it's enabled by default when code lenses are disabled :
+Fast way to enable it in setting:
+
+```json
+    "editor.codeLens": false,
+    "FSharp.lineLens.enabled": "replaceCodeLens"
+```
+
+other settings can be configured with settings `FSharp.lineLens.*`
+
+
 <a name="sln"></a>
 ## Sln support
 
