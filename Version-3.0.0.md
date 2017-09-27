@@ -48,7 +48,7 @@ Based on mode setting (see below), the projects are loaded.
 Modes using setting `FSharp.workspaceMode`
 
 - `sln`  (**default**) -> prefer sln, if any. Use the sln if only one exists, ask user with list if multiple exists. load the directory if noone
-- `directory` -> search starting from root directory (ignoring directories in `FSharp.excludeProjectDirectories` setting) for fspropj projects, up to `FSharp.workspaceModePeekDeepLevel` nested level of directories
+- `directory` -> search starting from root directory (ignoring directories in `FSharp.excludeProjectDirectories` setting) for fsproj projects, up to `FSharp.workspaceModePeekDeepLevel` nested level of directories
 - `ionideSearch`-> previous behaviour (legacy), search of fsproj in ionide side (the mode `directory` search using FSAC)
 
 additional configurations:
