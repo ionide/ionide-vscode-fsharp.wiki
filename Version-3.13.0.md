@@ -34,7 +34,7 @@ Using oldfsproj and fsx scripts is supported too, but require mono/.net installe
 
 That require msbuild installed (so .NET and mono again, but that's expected because these project target that), but should (hopefully) work better and remove some maintenance pain.
 
-To make oldfsproj/fsx work, atm, `msbuild` should be in PATH (is not yet configurable/autodiscovered).
+The **oldfsproj/fsx, atm, require that `msbuild` must be in PATH** (is not yet configurable/autodiscovered).
 - on Windows usually mean open VSCode from `Developer Command Prompt for VS`
 - or mac/linux mean having mono >= 5.2 installed
 
