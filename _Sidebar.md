@@ -1,4 +1,6 @@
 - [[Home]]
+- How to:
+  - [[Debug a Test|HOWTO-Debug-a-Test]]
 - Versions:
   - [[3.13.0|Version-3.13.0]]
   - [[3.0.0|Version-3.0.0]]
