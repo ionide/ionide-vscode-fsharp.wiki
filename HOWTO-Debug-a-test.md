@@ -8,9 +8,9 @@ Add the following code at beginning of the test you want to debug, to wait the d
     System.Diagnostics.Debugger.Break()
 ```
 
-Run the tests, usually with `dotnet test`
+Run the tests, usually with `dotnet test`, who will wait until the debugger is attached
 
-Now go in `Debug`, and launch configuration `.NET Core Attach`.
+Now in vscode go in `Debug`, and launch configuration `.NET Core Attach`.
 
 Select the test process, and debugger should attach go in debugging mode
 
