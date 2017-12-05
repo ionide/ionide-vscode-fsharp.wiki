@@ -16,6 +16,7 @@ Select the test process, and debugger should attach go in debugging mode
 
 
 NOTE you can filter the test to run with `dotnet test --filter "TestName"`
+
 NOTE see the complete list of tests with `dotnet test --list-tests`
 
 
