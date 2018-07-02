@@ -3,6 +3,8 @@ One way is to attach the debugger to a running `dotnet test`.
 Add the following code at beginning of the test you want to debug, to wait the debugger
 
 ```fsharp
+    if not(System.Diagnostics.Debugger.IsAttached) then
+      printfn "Please attach a debugger, PID: %d" (System.Diagnostics.Process.GetCurrentProcess().Id)
     while not(System.Diagnostics.Debugger.IsAttached) do
       System.Threading.Thread.Sleep(100)
     System.Diagnostics.Debugger.Break()
