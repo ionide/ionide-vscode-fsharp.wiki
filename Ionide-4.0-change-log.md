@@ -1,5 +1,4 @@
 **TODO:**
-* Implement line lenses support
 * Implement `onHover` Info Panel update
 * Use status bar indicator for project notifications
 
