@@ -1,6 +1,5 @@
 **TODO:**
 * Implement `onHover` Info Panel update
-* Use status bar indicator for project notifications
 
 **Changes:**
 * Remove `workspaceMode` setting - we always use FSAC based search to detect projects or solutions in workspace
@@ -14,6 +13,8 @@
 * Remove `customTypecheckingDelay` setting
 * Remove `disableInMemoryProjectReferences` setting
 * `F#: New Project` command now creates F# Core projects
+* Improve support for FAKE scripts
+* Add FAKE Target outline for FAKE scripts
 
 **Internal changes:**
 * Use LSP as communication protocol
