@@ -10,8 +10,9 @@ let debugBreak () =
       System.Threading.Thread.Sleep(100)
     System.Diagnostics.Debugger.Break()
 ```
+Before you run the tests, you must configure vstest to output the process ID to the terminal. You do that by setting the environment variable `VSTEST_HOST_DEBUG` to 1. How you do that depends on your operating system. After you set that environment variable, restart VSCode.
 
-Run the tests, usually with `dotnet test`, who will wait until the debugger is attached
+Run the tests, usually with `dotnet test`, which will wait until the debugger is attached. You should see a process ID in the terminal output.
 
 Now in VSCode in the `Debug` pane on the left, select the configuration `.NET Core Attach`, and click the `Start Debugging` button.
 
@@ -26,7 +27,7 @@ Now in VSCode in the `Debug` pane on the left, select the configuration `.NET Co
 ```
 )
 
-Select the test process, and the debugger should attach and break where you put the `Debugger.Break` call. If you can't find the Process ID in the console window, then try selecting the process that looks like "dotnet.exe exec --runtimeconfig ...".
+Select the test process with the process ID from the terminal window, and the debugger should attach and break at some external line of code. Click the continue button and then it should break where you put the `Debugger.Break` call.
 
 NOTE: You can filter the test to run with `dotnet test --filter "TestName"`
 
