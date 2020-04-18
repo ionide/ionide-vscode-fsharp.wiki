@@ -10,7 +10,7 @@ let debugBreak () =
       System.Threading.Thread.Sleep(100)
     System.Diagnostics.Debugger.Break()
 ```
-Before you run the tests, you must configure vstest to output the process ID to the terminal. You do that by setting the environment variable `VSTEST_HOST_DEBUG` to 1. How you do that depends on your operating system. After you set that environment variable, restart VSCode.
+Before you run the tests, you must configure vstest to output the process ID to the terminal. You do that by setting the environment variable `VSTEST_HOST_DEBUG` to 1 **for the process scope**. How you do that depends on your operating system. In Windows, run `VSTEST_HOST_DEBUG=1` in a git bash terminal. (You might need to first set that variable to 0 using the Windows control panel.) When you're done debugging, either set it back to 0, or kill the terminal and use a new one for testing without debugging.
 
 Run the tests, usually with `dotnet test`, which will wait until the debugger is attached. You should see a process ID in the terminal output.
 
